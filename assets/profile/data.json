@@ -367,46 +367,48 @@
       ["2026-11-28", 6, 51, 0, 0],
       ["2026-11-29", 0, 52, 0, 0],
       ["2026-11-30", 1, 52, 0, 0],
-      ["2026-12-01", 2, 52, 1, 3]
+      ["2026-12-01", 2, 52, 1, 3],
+      ["2026-12-02", 3, 52, 0, 0],
+      ["2026-12-03", 4, 52, 0, 0]
     ],
     "total": 386
   },
   "github": {
-    "followers": 185,
+    "followers": 186,
     "public_repos": 31,
     "stars": {
-      "Free-Telegram-Proxy": 279,
-      "Free-v2ray-Configs": 964
+      "Free-Telegram-Proxy": 282,
+      "Free-v2ray-Configs": 968
     },
-    "stars_total": 1332
+    "stars_total": 1339
   },
   "mtproto": {
-    "collected": 5699,
-    "dc_ok": 1398,
-    "dns_ok": 5149,
-    "tcp_ok": 2053,
-    "verified_links": 1367,
-    "verified_servers": 638
+    "collected": 5719,
+    "dc_ok": 1436,
+    "dns_ok": 5115,
+    "tcp_ok": 2032,
+    "verified_links": 1436,
+    "verified_servers": 679
   },
   "synced": {
-    "contributions": "2026-12-01",
-    "github": "2026-12-01",
-    "mtproto": "2026-12-01",
-    "t.me/Raydikalx": "2026-12-01",
-    "t.me/TgPriceNft": "2026-12-01",
-    "t.me/crypttopiaa": "2026-12-01",
-    "t.me/v2adikal": "2026-12-01",
-    "v2ray": "2026-12-01"
+    "contributions": "2026-12-03",
+    "github": "2026-12-03",
+    "mtproto": "2026-12-03",
+    "t.me/Raydikalx": "2026-12-03",
+    "t.me/TgPriceNft": "2026-12-03",
+    "t.me/crypttopiaa": "2026-12-03",
+    "t.me/v2adikal": "2026-12-03",
+    "v2ray": "2026-12-03"
   },
   "telegram": {
-    "Raydikalx": 11979,
-    "TgPriceNft": 856,
-    "crypttopiaa": 6039,
-    "v2adikal": 333
+    "Raydikalx": 12039,
+    "TgPriceNft": 860,
+    "crypttopiaa": 6038,
+    "v2adikal": 332
   },
   "v2ray": {
-    "countries": 39,
+    "countries": 42,
     "interval_min": 15,
-    "verified": 1382
+    "verified": 1361
   }
 }
